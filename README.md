@@ -1,8 +1,8 @@
 
 <h1><b>Hi there, I'm Prathmesh Awasarmal! 👋</b></h1>
 <br>
-### 📊 Aspiring Data Analyst | Power BI Enthusiast
 
+ **###📊 Aspiring Data Analyst | Power BI Enthusiast**
 I am passionate about extracting insights from data and building interactive dashboards. I am a Computer Engineering graduate interested in Data Analytics and Business Intelligence.
 
 - 🔭 **I’m currently working on:** Data Analytics and Power BI Projects
