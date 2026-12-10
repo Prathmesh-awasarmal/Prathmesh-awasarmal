@@ -1,110 +1,174 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050816,50:164EAA,100:7C3AED&text=PRATHMESH%20AWASARMAL&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=DATA%20ANALYST%20%7C%20POWER%20BI%20DEVELOPER&descSize=17&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:164EAA,100:7C3AED&text=PRATHMESH%20AWASARMAL&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE&descSize=19&descAlignY=62" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Insights;Building+Interactive+Dashboards;Exploring+Python+%7C+SQL+%7C+Power+BI" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Transforming+Data+Into+Insights;Python+%7C+SQL+%7C+Power+BI;Building+Interactive+Dashboards" />
 
 <br/>
 
-<a href="https://github.com/Prathmesh-awasarmal">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 <a href="https://www.linkedin.com/in/prathmesh-awasarmal/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Prathmesh-awasarmal">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## ◈ 01 — ABOUT ME
+# 👨‍💻 ABOUT ME
 
-```text
-DATA ANALYST | BUSINESS INTELLIGENCE
-```
+Hello! I'm **Prathmesh Awasarmal**, a Computer Engineering graduate passionate about Data Analytics, Business Intelligence and Data Visualization.
 
-Hello! I'm **Prathmesh Awasarmal**, a Computer Engineering graduate passionate about transforming raw data into meaningful business insights.
+I enjoy exploring datasets, discovering meaningful patterns and building dashboards that help turn complex information into actionable insights.
 
-- 📊 Interested in Data Analytics & Business Intelligence.
-- 🐍 Working with Python, Pandas and NumPy.
-- 🗄️ Practicing SQL and MySQL.
-- 📈 Creating interactive Power BI dashboards.
-- 🎯 Looking for opportunities in Data Analytics and BI.
+| PROFILE | DETAILS |
+|:---|:---|
+| 🎓 Education | B.E. Computer Engineering |
+| 🎯 Career Interest | Data Analyst / BI Analyst |
+| 📊 Main Tool | Microsoft Power BI |
+| 🐍 Programming | Python |
+| 🗄️ Database | SQL / MySQL |
+| 📍 Location | Jalgaon, Maharashtra, India |
 
 ---
 
-## ◈ 02 — TECHNICAL ARSENAL
+# ⚡ TECHNICAL SKILLS
 
 <div align="center">
 
 ### PROGRAMMING & DATABASE
 
-<img src="https://skillicons.dev/icons?i=python,mysql" />
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" />
 
 ### DATA ANALYTICS & VISUALIZATION
 
-<img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib" />
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/SEABORN-4C72B0?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## ◈ 03 — FEATURED PROJECTS
+# 🚀 FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+## 🎧 SPOTIFY DATA PROJECT
+
+<img src="https://img.shields.io/badge/POWER_BI-DASHBOARD-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+</div>
+
+**Project Overview**
+
+A Power BI project focused on exploring music streaming data and discovering useful trends.
+
+**Highlights**
+- Track and artist insights
+- Music release trends
+- Streaming analysis
+- Interactive visualizations
 
 <div align="center">
 
 <a href="https://github.com/Prathmesh-awasarmal/spotify-data-project">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathmesh-awasarmal&repo=spotify-data-project&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+## 📊 PYTHON DATA VISUALIZATION
+
+<img src="https://img.shields.io/badge/PYTHON-DATA_ANALYSIS-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+</div>
+
+**Project Overview**
+
+A Python visualization project exploring data through different chart types and graphical techniques.
+
+**Highlights**
+- Matplotlib visualization
+- Seaborn plots
+- Distribution plots
+- Categorical analysis
+
+<div align="center">
 
 <a href="https://github.com/Prathmesh-awasarmal/data-visualization">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathmesh-awasarmal&repo=data-visualization&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
+</td>
+</tr>
+</table>
+
 ---
 
-## ◈ 04 — GITHUB ANALYTICS
+# 📈 GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Prathmesh-awasarmal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Prathmesh-awasarmal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathmesh-awasarmal&layout=compact&theme=tokyonight&hide_border=true"/>
+<br/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathmesh-awasarmal&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## ◈ 05 — CURRENT FOCUS
-
-| Area | Focus |
-|---|---|
-| Python | Data Analysis |
-| SQL | Queries & Joins |
-| Power BI | Dashboards & DAX |
-| Excel | Data Cleaning & Reporting |
-| Machine Learning | Fundamentals |
-
----
+# 🎯 CURRENT LEARNING
 
 <div align="center">
 
-### LET'S CONNECT
+| PYTHON | SQL | POWER BI | MACHINE LEARNING |
+|:---:|:---:|:---:|:---:|
+| Data Analysis | Joins & Queries | Dashboards | Fundamentals |
+| Pandas | MySQL | DAX | Basics |
 
-**OPEN TO DATA ANALYST & BI OPPORTUNITIES**
+</div>
+
+---
+
+# 🤝 LET'S CONNECT
+
+<div align="center">
+
+**Interested in Data Analytics and Business Intelligence opportunities.**
 
 <a href="https://www.linkedin.com/in/prathmesh-awasarmal/">
-<img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/Prathmesh-awasarmal">
+<img src="https://img.shields.io/badge/VISIT_MY_GITHUB-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164EAA,100:7C3AED&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164EAA,100:7C3AED&height=120&section=footer"/>
 
 </div>
